@@ -5287,6 +5287,23 @@
       "sourceHash": "sha1:1ad620d8ca297405265fb99b90b2214fae699fe2",
       "sourceStorageKey": "01M6MGV1P9MB6W4Y0WKYBTRDJX.jpg",
       "width": 2048
+    },
+    "01M7H1VVWQ8EW1WRVY54WS27PQ": {
+      "alt": "Kaitlyn and Corey on their wedding day at Kooroomba Vineyards and Lavender Farm, photo by Dreamlife Photography",
+      "asset": "af156c99f5a0db7fb0aa2dfd659c203509956f6d9b1837a5614c7108e790338c.jpg",
+      "blurhash": "LxIhNtoej[t7_Nt7j[j[?cbHjtoe",
+      "caption": "",
+      "dominantColor": "rgb(130,120,113)",
+      "focalX": null,
+      "focalY": null,
+      "height": 2048,
+      "id": "01M7H1VVWQ8EW1WRVY54WS27PQ",
+      "mimeType": "image/jpeg",
+      "sha256": "af156c99f5a0db7fb0aa2dfd659c203509956f6d9b1837a5614c7108e790338c",
+      "size": 1239053,
+      "sourceHash": "sha1:ddf4693cd49cc2d95ab1265bcbd01227e2e13bbe",
+      "sourceStorageKey": "01M7H1VS2Z5FE5R3RAA448Z2KR.jpg",
+      "width": 2048
     }
   }
 }
