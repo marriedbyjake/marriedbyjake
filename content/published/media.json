@@ -5304,6 +5304,23 @@
       "sourceHash": "sha1:ddf4693cd49cc2d95ab1265bcbd01227e2e13bbe",
       "sourceStorageKey": "01M7H1VS2Z5FE5R3RAA448Z2KR.jpg",
       "width": 2048
+    },
+    "01M8QW17W7T03YAPW2Y08968GA": {
+      "alt": "Vanessa and Ben on their wedding day at Gabbinbar, photo by Fennel & Fern Photography",
+      "asset": "704baec388480c21c32b7f8f9a7e2c86096104b12b2a6134c9938f094a8d4631.jpg",
+      "blurhash": "LGG[Zp~qIUbd?a?btn%2?cxt%2xu",
+      "caption": "",
+      "dominantColor": "rgb(121,107,95)",
+      "focalX": null,
+      "focalY": null,
+      "height": 2048,
+      "id": "01M8QW17W7T03YAPW2Y08968GA",
+      "mimeType": "image/jpeg",
+      "sha256": "704baec388480c21c32b7f8f9a7e2c86096104b12b2a6134c9938f094a8d4631",
+      "size": 819292,
+      "sourceHash": "sha1:8ef4f32c6a289be1ecc68f8c78bd9a2f6d5159c6",
+      "sourceStorageKey": "01M8QW16JWJ5SNVDFS26NMCVWF.jpg",
+      "width": 2048
     }
   }
 }

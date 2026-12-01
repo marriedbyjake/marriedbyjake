@@ -1,5 +1,5 @@
 {
-  "contentHash": "92cc0d186f4db8c4608b4cb288c9178ba4838246542bc5d0dc30574c15fb4ab6",
+  "contentHash": "0428c8420b75281709bf17d7f088b247915d60737369c86b028bdfd18612eb66",
   "counts": {
     "infopages": 3,
     "posts": 22,
@@ -7,18 +7,18 @@
     "readings": 12,
     "services": 4,
     "website": 47,
-    "weddingtestimonials": 589
+    "weddingtestimonials": 590
   },
   "files": {
     "infopages.json": "ab475b8049c50fa4726c1939b53f4aef713b89edfb3d687aedaedaf41bbafdcc",
-    "media.json": "5f8a9ad70d68c53bd52a693de211c2873ea369aa0885b91a3c079282c74d029a",
+    "media.json": "94ce638fb7430051129853cccd6ccebfbfe414ec2d41d562a88358ed8436aee8",
     "posts.json": "a4eb45f545ffaee14b04a05ee69cfa05abd75c8f35a2c55a0da0728071b0fa6e",
     "pricing.json": "67590090f247a8a2665e0ac9243b2e06631d429bf1a3c99598e54786a8369419",
     "readings.json": "d786adc5142d120aab351083b8e7bd858dd7993f64406822c399feeb0b6bbfcd",
     "services.json": "cfc284462a8243584ba2a709ae3d2e1d858daaac75f56064d117254c5868f707",
     "shared.json": "e5aecf14d58e86bce5c47dac27b0182d6190f907899f125c3ad9c77675db9606",
     "website.json": "bcc832377ca0c845e9982659031e159d2fe1ac9acde7bc8517e9fb57df2a4ec2",
-    "weddingtestimonials.json": "0c1f98301f7d6a6b0828c5bf1196277a7a38323f569c6084cea9b129773917f5"
+    "weddingtestimonials.json": "9ccec2da44a41ea7163a9e65a49fd460a5c59db9c28b17ab364c42db2a4f950d"
   },
   "formatVersion": 1
 }
